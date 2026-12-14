@@ -25,6 +25,10 @@ LinkedIn write-up: https://www.linkedin.com/posts/elsayed-elmandoh-b5849a1b8_is-
   <img src="docs/02_results/neg_results.png" alt="Sentiment Sleuth — neg results" width="45%">
 </p>
 
+## Demo
+
+Also on YouTube: [Recorded walkthrough · problem, data, model and a reproducible build](https://youtu.be/3sK3hZ6b6Qo).
+
 ## Table of Contents
 - [Overview](#overview)
 - [Key Features](#key-features)
