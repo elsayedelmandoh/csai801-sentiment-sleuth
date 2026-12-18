@@ -62,6 +62,8 @@ The Streamlit app loads saved artifacts via `src.utils.helpers` and exposes mult
 * **Notebooks for Reproducibility:** Step-by-step Jupyter notebooks for data acquisition, EDA, preprocessing, feature engineering and model training are included under `notebooks/`.
 
 
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/amazon-review-sentiment-four-classical-models - four classical classifiers on one TF-IDF matrix over 80,000 training and 20,000 held-out Amazon reviews, run on Kaggle.
+
 ## Setup
 0. Prerequisites
 Before running this project, ensure you have the following installed:
