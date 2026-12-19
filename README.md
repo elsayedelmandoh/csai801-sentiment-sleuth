@@ -1,4 +1,6 @@
 ---
+
+Weights & Biases: [amazon-review-sentiment-four-classical-models](https://forge.coreweave.com/wandb/elsayedelmandoh7/amazon-review-sentiment-four-classical-models) - the logged run.
 title: Sentiment Sleuth
 emoji: 🚀
 colorFrom: red
