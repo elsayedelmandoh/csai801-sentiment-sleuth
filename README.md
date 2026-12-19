@@ -77,7 +77,7 @@ Before running this project, ensure you have the following installed:
 
 1. Clone the Repository
 ```bash
-git clone https://github.com/elsayedelmandoh/sentiment-sleuth
+git clone https://github.com/elsayedelmandoh/csai801-sentiment-sleuth
 cd sentiment-sleuth
 ```
 2. Create Conda Environment
