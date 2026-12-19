@@ -66,6 +66,8 @@ Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/amazon-review-senti
 
 Weights & Biases: [amazon-review-sentiment-four-classical-models](https://forge.coreweave.com/wandb/elsayedelmandoh7/amazon-review-sentiment-four-classical-models) - the logged run.
 
+Hugging Face: [sentiment-sleuth](https://huggingface.co/spaces/elsayedelmandoh/sentiment-sleuth) - the Space behind the demo.
+
 ## Setup
 0. Prerequisites
 Before running this project, ensure you have the following installed:
