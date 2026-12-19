@@ -1,6 +1,4 @@
 ---
-
-Weights & Biases: [amazon-review-sentiment-four-classical-models](https://forge.coreweave.com/wandb/elsayedelmandoh7/amazon-review-sentiment-four-classical-models) - the logged run.
 title: Sentiment Sleuth
 emoji: 🚀
 colorFrom: red
@@ -65,6 +63,8 @@ The Streamlit app loads saved artifacts via `src.utils.helpers` and exposes mult
 
 
 Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/amazon-review-sentiment-four-classical-models - four classical classifiers on one TF-IDF matrix over 80,000 training and 20,000 held-out Amazon reviews, run on Kaggle.
+
+Weights & Biases: [amazon-review-sentiment-four-classical-models](https://forge.coreweave.com/wandb/elsayedelmandoh7/amazon-review-sentiment-four-classical-models) - the logged run.
 
 ## Setup
 0. Prerequisites
